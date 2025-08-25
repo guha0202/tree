@@ -1,0 +1,13 @@
+# build/artifacts
+tar/
+*.o
+*.exe
+*.class
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
+
+# temp
+*.log
